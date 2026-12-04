@@ -49,7 +49,7 @@ def create_app(database=None):
     def home():
         return jsonify(
             application="DevOps IT Incident Tracker",
-            version="1.1.0",
+            version="1.0.0",
             description="IT infrastructure incident management API"
         )
 
